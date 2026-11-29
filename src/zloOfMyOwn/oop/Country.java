@@ -8,7 +8,7 @@ public class Country implements Comparable<Country>
     String continent;
     Long population;
     Double avgAge;
-    Comparator<Country> BY_AGE = new Comparator<Country>()
+    /*Comparator<Country> BY_AGE = new Comparator<Country>()
     {
         @Override
         public int compareTo(Country c1,Country c2)
@@ -16,16 +16,13 @@ public class Country implements Comparable<Country>
 
             return Double.compare(c1.avgAge, c2.avgAge);
         }
-    };
-    Comparable<Country> BY_NAME_LENGTH = new Comparable<Country>()
+    };*/
+    @Override 
+    public int compareTo(Country c)
     {
-        @Override
-        public int compareTo(Country o1,Country c2)
-        {
-
-            return 0;
-        }
-    };
+        return this.name.toLowerCase().compareTo(c.name.toLowerCase());
+    }
+    
     public Country(String name,String continent,long population,double avgAge)
     {
         this.name = name;
@@ -48,13 +45,14 @@ public class Country implements Comparable<Country>
 
         }
 
-    public static final Comparator<Country> BY_POPULATION = new Comparator<Country>() {
+   /* public static final Comparator<Country> BY_POPULATION = new Comparator<Country>() //TODO : PROC TO NA ME RVE
+    {
         @Override
         public int compare(Country o1, Country o2)
         {
-            return 0;
+            return Long.compare(o1.population, o2.population);
         }
-    };
+    };*/ 
 
     }
 }

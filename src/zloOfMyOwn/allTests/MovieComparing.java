@@ -44,7 +44,7 @@ public class MovieComparing
 
         Collections.shuffle(movies);
 
-        Collections.sort(movies,);
+        movies.sort(Movie.BY_RATING);
 
 
 
