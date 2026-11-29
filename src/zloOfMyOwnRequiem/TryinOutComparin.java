@@ -25,8 +25,11 @@ public class TryinOutComparin
         thingsList.add(new Thing("PCB", "Used", 1));
         thingsList.add(new Thing("Assorted minerals", "Good", 1));
 
-        Collections.shuffle(thingsList);
 
+        Collections.shuffle(thingsList);
+        Collections.sort(thingsList);
+        
+        //Collections.sort(thingsList.reversed()); // pro obracenej output ofc
 
         printAll(thingsList);
 
@@ -34,21 +37,43 @@ public class TryinOutComparin
 
     }
 }
-    class Thing
+class Thing implements Comparable<Thing>
+{
+    String name;
+    String quality;
+    int quantity;
+    public Thing(String name, String quality, int quantity)
     {
-        String name;
-        String quality;
-        int quantity;
-        public Thing(String name, String quality, int quantity)
-        {
-            this.name = name;
-            this.quality = quality;
-            this.quantity = quantity;
-        }
-
-        @Override
-        public String toString() {
-            
-            return name + ", Quality : " + quality + ", How much : " + quantity;
-        }
+        this.name = name;
+        this.quality = quality;
+        this.quantity = quantity;
     }
+
+    /*@Override // natural by quantity (vzestupne)
+    public int compareTo(Thing th)
+    {
+        
+        return this.quantity - th.quantity;
+    }*/
+
+    //Nemuzu delat vic compareTo bo proste override yk
+    
+    @Override 
+    public int compareTo(Thing th) // by jmeno abecedne
+    {
+        
+        return this.name.toLowerCase().compareTo(th.name.toLowerCase());
+    }
+    
+    // AAAND HERE COME COMPARATORY
+
+
+
+
+
+    @Override
+    public String toString() {
+        
+        return name + ", Quality : " + quality + ", How much : " + quantity;
+    }
+}
