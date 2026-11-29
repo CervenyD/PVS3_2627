@@ -31,6 +31,19 @@ public class TryinOutComparin
         
         //Collections.sort(thingsList.reversed()); // pro obracenej output ofc
 
+        //Anon class 
+        /*Comparator<Thing> byQualityANON = new Comparator<Thing>()
+        {
+            @Override
+            public int compare(Thing th1, Thing th2)
+            {
+                return th1.quality.toLowerCase().compareTo(th2. quality.toLowerCase());
+            }
+        };*/
+        //thingsList.sort(byQualityANON);
+        
+
+
         printAll(thingsList);
 
 
@@ -66,7 +79,14 @@ class Thing implements Comparable<Thing>
     }
     
     // AAAND HERE COME COMPARATORY
-
+    public Comparator<Thing> BY_QTY = new Comparator<Thing>()
+    {
+        @Override
+        public int compare(Thing th1, Thing th2)
+        {
+            return Integer.compare(th1.quantity, th2.quantity);
+        }
+    };
 
 
 
