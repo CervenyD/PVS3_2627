@@ -1,5 +1,6 @@
 package zloOfMyOwn.oop.adtsBolest;
 
+
 public class StringQue
 {
     QueLink first, last;
@@ -33,6 +34,21 @@ public class StringQue
 
        return toReturnn;
     }
+    int getSize()
+    {
+        int sizeCounter = 1;
+        QueLink helper = first;
+        if (helper == null){
+            return 0;
+        }
+
+        //dokud vedle tebe neco je...
+        while (helper.next != null){
+            sizeCounter++;
+            helper = helper.next;
+        }
+        return sizeCounter;
+    } // TODO : taken from minen't code, learn how ts works etc etc idgaf rn gotta focus
 }
 class QueLink
 {

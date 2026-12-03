@@ -1,5 +1,6 @@
 package zloOfMyOwnRequiem;
 
-public class StringStack {
+public class StringStack
+{
     
 }
