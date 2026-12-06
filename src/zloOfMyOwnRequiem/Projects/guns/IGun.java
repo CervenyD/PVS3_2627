@@ -1,4 +1,4 @@
-package zloOfMyOwnRequiem.guns;
+package zloOfMyOwnRequiem.Projects.guns;
 
 public interface IGun
 {
