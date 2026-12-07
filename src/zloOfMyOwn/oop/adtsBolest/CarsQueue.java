@@ -141,8 +141,8 @@ class ElectroCar
         this.battCapacity = Math.max(0,this.battCapacity-this.consumption);
         this.lapCount++;
     }
-    public boolean canDrive()
+    /*public boolean canDrive()
     {
-        return this.getBattCapacity() - this.;
-    }
+        return this.getBattCapacity()  - this.;
+    }*/
 }
