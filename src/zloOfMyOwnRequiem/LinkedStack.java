@@ -52,3 +52,4 @@ class Link
         return current;
     }
 }
+//This whole thing's basically a template i think (even tho i didnt complete this yet)

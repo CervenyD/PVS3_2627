@@ -1,5 +1,4 @@
 package zloOfMyOwn.oop.adtsBolest;
-import oop.adts.QueueRacing;
 
 import java.util.LinkedList;
 import java.util.Queue;
@@ -33,7 +32,7 @@ public class CarsQueue
             cars.offer(firstt);
 
         }
-
+        System.out.println();
 
 
 
