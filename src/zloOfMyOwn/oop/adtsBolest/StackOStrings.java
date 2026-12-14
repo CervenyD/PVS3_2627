@@ -1,6 +1,6 @@
 package zloOfMyOwn.oop.adtsBolest;
 
-public class StackOStrings
+public class StackOStrings extends Stackk<T>
 {
     String[] data;
     int top; //XDDDD YAOI REFERENCE
