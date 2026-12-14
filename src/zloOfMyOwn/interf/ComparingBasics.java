@@ -7,6 +7,20 @@ import java.util.Comparator;
 
 public class ComparingBasics {
 
+    static <M extends Comparable<M>> M maxElement(M[] arrayyy)
+    {
+        //int maximummm = Integer.MIN_VALUE;
+        M maximummm = arrayyy[0];
+
+        for (M thing : arrayyy)
+        {
+            if (maximummm.compareTo(thing) < 0)  //Maximum smaller than thing
+            {
+                maximummm = thing;
+            }
+        }
+        return maximummm;
+    }
     static void printList(ArrayList<Item> items){
         for (Item i : items){
             System.out.println(i);

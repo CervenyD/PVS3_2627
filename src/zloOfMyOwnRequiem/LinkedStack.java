@@ -1,12 +1,12 @@
 package zloOfMyOwnRequiem;
 
-public class LinkedStack implements StackThing
+public class LinkedStackk implements StackThing
 {
-    Link data;
+    Linkk data;
     @Override
     public void push(String thing)
     {
-        Link currentChosen = data; //a wholeass string o' data
+        Linkk currentChosen = data; //a wholeass string o' data
         
         while (currentChosen.getCurrent() != null)
         {
@@ -39,11 +39,11 @@ public class LinkedStack implements StackThing
 
     
 }
-class Link
+class Linkk
 {
     private String current;
-    private Link next;
-    public Link getNext()
+    private Linkk next;
+    public Linkk getNext()
     {
         return next;
     }

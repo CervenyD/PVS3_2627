@@ -1,10 +1,10 @@
 package zloOfMyOwn.oop.adtsBolest;
 
-public interface Stackk
+public interface Stackk<T>
 {
-    void push(String item);
-    String pop();
-    String peek();
+    void push(T item);
+    T pop();
+    T peek();
     boolean isEmpty();
 }
 

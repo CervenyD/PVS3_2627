@@ -1,9 +1,9 @@
 package zloOfMyOwnRequiem;
 
-public interface StackThing
+public interface StackThing<T>
 {
-    void push(String thing); //Generics later
-    String pop();
-    String peek();
+    void push(T thing); //--Generics later--  GENERICS NOW
+    T pop();
+    T peek();
     boolean isEmpty();    
 } 
